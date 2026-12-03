@@ -94,20 +94,20 @@
 </td>
 <td width="50%" valign="top">
 
-### 💬 &nbsp; [JAVA_session ↗](https://github.com/Rezeks/JAVA_session)
+### ⚡ &nbsp; [RezeksTuner ↗](https://github.com/Rezeks/RezeksTuner)
 
-Учебный мессенджер с шифрованием, групповыми чатами и передачей файлов.
+Плейбук для AME Wizard: чистая Windows 10 22H2 без телеметрии, рекламы и мусора.
 
-`Java 21` `Spring Boot` `PostgreSQL` `Kafka`
+`AME Wizard` `YAML` `PowerShell` `winget`
 
 <details>
 <summary><b>Что внутри</b></summary>
 
-- Личные и групповые чаты.
-- Передача файлов и работа с шифрованием.
-- Spring Security и запуск через Docker.
+- Приватность: телеметрия, реклама, Cortana и Copilot отключены.
+- Удаление предустановленных приложений и ускорение системы.
+- Chrome, Steam, VS Code и другие программы через winget.
 
-[Открыть документацию →](https://github.com/Rezeks/JAVA_session#readme)
+[Скачать плейбук →](https://github.com/Rezeks/RezeksTuner/releases/latest)
 
 </details>
 
@@ -136,20 +136,20 @@
 </td>
 <td width="50%" valign="top">
 
-### 🔐 &nbsp; [CryptoLab ↗](https://github.com/Rezeks/Data_encryption)
+### 🛠️ &nbsp; [Rezeks Tweaker ↗](https://github.com/Rezeks/rezeks-tweaker)
 
-Учебная лаборатория классических шифров с веб-интерфейсом.
+Консольный твикер Windows 10/11: каждый твик включается и выключается одной цифрой.
 
-`Python` `FastAPI` `JavaScript`
+`PowerShell` `Windows 10/11` `CLI`
 
 <details>
 <summary><b>Что внутри</b></summary>
 
-- Шифрование и расшифровка текста.
-- Эксперименты с классическими алгоритмами.
-- Python API и интерфейс на HTML, CSS и JavaScript.
+- Твики системы: электропитание, телеметрия, мышь, Game DVR.
+- Чистка проводника и контекстного меню.
+- Метка ВКЛ / ВЫКЛ показывает реальное состояние системы.
 
-[Посмотреть API →](https://github.com/Rezeks/Data_encryption/blob/main/backend/main.py)
+[Открыть документацию →](https://github.com/Rezeks/rezeks-tweaker#readme)
 
 </details>
 
