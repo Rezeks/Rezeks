@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
 <title id="title">Rezeks — public GitHub statistics</title>
-<desc id="desc">9 public owned non-fork repositories, 0 stars, 0 followers. Languages count each repository&#x27;s primary language, excluding the profile repository. Updated 2026-12-03 UTC.</desc>
+<desc id="desc">10 public owned non-fork repositories, 0 stars, 0 followers. Languages count each repository&#x27;s primary language, excluding the profile repository. Updated 2026-12-04 UTC.</desc>
 <rect x="0.5" y="0.5" width="959" height="269" rx="18" fill="#0d1117" stroke="#29323d"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="32" y="36" fill="#eef2f6" font-size="19" font-weight="600">GitHub, in numbers.</text>
 <circle cx="794" cy="29" r="3" fill="#c8ff5f"/>
 <text x="807" y="33" fill="#a3b0bf" font-size="10" letter-spacing="1.8">PUBLIC SNAPSHOT</text>
-<text x="32" y="87" fill="#c8ff5f" font-size="34" font-weight="600">9</text>
+<text x="32" y="87" fill="#c8ff5f" font-size="34" font-weight="600">10</text>
 <text x="32" y="112" fill="#a3b0bf" font-size="13">Public repos</text>
 <text x="342" y="87" fill="#c8ff5f" font-size="34" font-weight="600">0</text>
 <text x="342" y="112" fill="#a3b0bf" font-size="13">Stars earned</text>
@@ -18,23 +18,23 @@
 <defs><clipPath id="language-bar"><rect x="32" y="178" width="896" height="9" rx="4.5"/></clipPath></defs>
 <rect x="32" y="178" width="896" height="9" rx="4.5" fill="#29323d"/>
 <g clip-path="url(#language-bar)">
-<rect x="32.000" y="178" width="224.000" height="9" fill="#c8ff5f"/>
-<rect x="256.000" y="178" width="112.000" height="9" fill="#b8a5ff"/>
-<rect x="368.000" y="178" width="112.000" height="9" fill="#64d9e8"/>
-<rect x="480.000" y="178" width="112.000" height="9" fill="#f6c177"/>
-<rect x="592.000" y="178" width="336.000" height="9" fill="#768597"/>
+<rect x="32.000" y="178" width="199.111" height="9" fill="#c8ff5f"/>
+<rect x="231.111" y="178" width="199.111" height="9" fill="#b8a5ff"/>
+<rect x="430.222" y="178" width="99.556" height="9" fill="#64d9e8"/>
+<rect x="529.778" y="178" width="99.556" height="9" fill="#f6c177"/>
+<rect x="629.333" y="178" width="298.667" height="9" fill="#768597"/>
 </g>
 <circle cx="36" cy="209" r="4" fill="#c8ff5f"/>
-<text x="47" y="213" fill="#a3b0bf" font-size="11"><title>TypeScript</title>TypeScript · 2</text>
+<text x="47" y="213" fill="#a3b0bf" font-size="11"><title>PowerShell</title>PowerShell · 2</text>
 <circle cx="215" cy="209" r="4" fill="#b8a5ff"/>
-<text x="226" y="213" fill="#a3b0bf" font-size="11"><title>Go</title>Go · 1</text>
+<text x="226" y="213" fill="#a3b0bf" font-size="11"><title>TypeScript</title>TypeScript · 2</text>
 <circle cx="394" cy="209" r="4" fill="#64d9e8"/>
-<text x="405" y="213" fill="#a3b0bf" font-size="11"><title>Java</title>Java · 1</text>
+<text x="405" y="213" fill="#a3b0bf" font-size="11"><title>Go</title>Go · 1</text>
 <circle cx="573" cy="209" r="4" fill="#f6c177"/>
-<text x="584" y="213" fill="#a3b0bf" font-size="11"><title>JavaScript</title>JavaScript · 1</text>
+<text x="584" y="213" fill="#a3b0bf" font-size="11"><title>Java</title>Java · 1</text>
 <circle cx="752" cy="209" r="4" fill="#768597"/>
 <text x="763" y="213" fill="#a3b0bf" font-size="11"><title>Other</title>Other · 3</text>
 <text x="32" y="248" fill="#a3b0bf" font-size="10">Owned public repos · No forks · Languages exclude this profile</text>
-<text x="928" y="248" text-anchor="end" fill="#a3b0bf" font-size="10">Updated 2026-12-03 UTC</text>
+<text x="928" y="248" text-anchor="end" fill="#a3b0bf" font-size="10">Updated 2026-12-04 UTC</text>
 </g>
 </svg>

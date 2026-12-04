@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
-<title id="title">Rezeks — contribution city</title><desc id="desc">Isometric contribution calendar for Rezeks, 2025-11-30 through 2026-12-03. 105 contributions across 23 active days. The tallest day has 19 contributions. Column height is proportional to the daily contribution count.</desc>
+<title id="title">Rezeks — contribution city</title><desc id="desc">Isometric contribution calendar for Rezeks, 2025-11-30 through 2026-12-04. 110 contributions across 24 active days. The tallest day has 19 contributions. Column height is proportional to the daily contribution count.</desc>
 <defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18242b"/><stop offset="1" stop-color="#0d151c"/></linearGradient>
 <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8ff5f" stop-opacity=".22"/><stop offset="1" stop-color="#c8ff5f" stop-opacity=".01"/></linearGradient>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>
@@ -8,9 +8,9 @@
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="32" y="43" fill="#eef2f6" font-size="23" font-weight="650" letter-spacing="1">CONTRIBUTION CITY</text>
 <text x="32" y="71" fill="#a3b0bf" font-size="14" >One day. One block. A year of building.</text>
-<text x="32" y="113" fill="#c8ff5f" font-size="28" font-weight="650">105</text>
+<text x="32" y="113" fill="#c8ff5f" font-size="28" font-weight="650">110</text>
 <text x="92" y="113" fill="#a3b0bf" font-size="14" >contributions</text>
-<text x="252" y="113" fill="#c8ff5f" font-size="28" font-weight="650">23</text>
+<text x="252" y="113" fill="#c8ff5f" font-size="28" font-weight="650">24</text>
 <text x="295" y="113" fill="#a3b0bf" font-size="14" >active days</text>
 <text x="472" y="113" fill="#c8ff5f" font-size="28" font-weight="650">19</text>
 <text x="515" y="113" fill="#a3b0bf" font-size="14" >peak day</text>
@@ -1832,10 +1832,10 @@
 <polygon points="678.99,385.02 667.86,382.29 667.86,384.29 678.99,387.02" fill="#1b2a33" />
 <polygon points="680.96,375.83 692.09,378.56 678.99,385.02 667.86,382.29" fill="#263640" stroke="#07120f" stroke-width=".45"/>
 </g>
-<g><title>2026-12-03: 0 contributions</title>
-<polygon points="789.54,379.41 776.44,385.87 776.44,387.87 789.54,381.41" fill="#14212b" />
-<polygon points="776.44,385.87 765.31,383.14 765.31,385.14 776.44,387.87" fill="#1b2a33" />
-<polygon points="778.41,376.68 789.54,379.41 776.44,385.87 765.31,383.14" fill="#263640" stroke="#07120f" stroke-width=".45"/>
+<g><title>2026-12-03: 5 contributions</title>
+<polygon points="789.54,354.67 776.44,361.14 776.44,387.87 789.54,381.41" fill="#2c5335" />
+<polygon points="776.44,361.14 765.31,358.41 765.31,385.14 776.44,387.87" fill="#527a37" />
+<polygon points="778.41,351.94 789.54,354.67 776.44,361.14 765.31,358.41" fill="#77ad48" stroke="#07120f" stroke-width=".45"/>
 </g>
 <g><title>2026-11-20: 0 contributions</title>
 <polygon points="747.44,380.61 734.34,387.07 734.34,389.07 747.44,382.61" fill="#14212b" />
@@ -1856,6 +1856,11 @@
 <polygon points="718.59,385.06 705.49,391.52 705.49,393.52 718.59,387.06" fill="#14212b" />
 <polygon points="705.49,391.52 694.36,388.79 694.36,390.79 705.49,393.52" fill="#1b2a33" />
 <polygon points="707.46,382.33 718.59,385.06 705.49,391.52 694.36,388.79" fill="#263640" stroke="#07120f" stroke-width=".45"/>
+</g>
+<g><title>2026-12-04: 0 contributions</title>
+<polygon points="773.94,387.11 760.84,393.57 760.84,395.57 773.94,389.11" fill="#14212b" />
+<polygon points="760.84,393.57 749.71,390.84 749.71,392.84 760.84,395.57" fill="#1b2a33" />
+<polygon points="762.81,384.38 773.94,387.11 760.84,393.57 749.71,390.84" fill="#263640" stroke="#07120f" stroke-width=".45"/>
 </g>
 <g><title>2026-11-21: 0 contributions</title>
 <polygon points="731.84,388.31 718.74,394.77 718.74,396.77 731.84,390.31" fill="#14212b" />
@@ -1885,7 +1890,7 @@
 <rect x="154" y="432" width="15" height="15" rx="3" fill="#d5ff80"/>
 <text x="187" y="444" fill="#7f91a3" font-size="11" >HIGH</text>
 <text x="928" y="444" fill="#a3b0bf" font-size="12" text-anchor="end">Height = daily contributions</text>
-<text x="32" y="478" fill="#7f91a3" font-size="11" >2025-11-30 — 2026-12-03</text>
-<text x="928" y="478" fill="#7f91a3" font-size="11" text-anchor="end">Updated 2026-12-03 UTC</text>
+<text x="32" y="478" fill="#7f91a3" font-size="11" >2025-11-30 — 2026-12-04</text>
+<text x="928" y="478" fill="#7f91a3" font-size="11" text-anchor="end">Updated 2026-12-04 UTC</text>
 </g>
 </svg>
