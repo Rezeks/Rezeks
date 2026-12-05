@@ -24,7 +24,7 @@
 <text x="175.1" y="267" fill="#eef2f6" font-size="11" text-anchor="middle">Wed</text>
 <rect x="217.5" y="202.8" width="33.0" height="45.2" rx="4" fill="#2b3a45" class="bar" style="animation-delay:0.24s"><title>Thursday: 25 contributions</title></rect>
 <text x="234.0" y="267" fill="#a3b0bf" font-size="11" text-anchor="middle">Thu</text>
-<rect x="276.4" y="224.5" width="33.0" height="23.5" rx="4" fill="#2b3a45" class="bar" style="animation-delay:0.32s"><title>Friday: 13 contributions</title></rect>
+<rect x="276.4" y="219.0" width="33.0" height="29.0" rx="4" fill="#2b3a45" class="bar" style="animation-delay:0.32s"><title>Friday: 16 contributions</title></rect>
 <text x="292.9" y="267" fill="#a3b0bf" font-size="11" text-anchor="middle">Fri</text>
 <rect x="335.2" y="233.5" width="33.0" height="14.5" rx="4" fill="#2b3a45" class="bar" style="animation-delay:0.40s"><title>Saturday: 8 contributions</title></rect>
 <text x="351.7" y="267" fill="#a3b0bf" font-size="11" text-anchor="middle">Sat</text>
@@ -52,6 +52,6 @@
 <text x="912" y="241" fill="#a3b0bf" font-size="11" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Liberation Mono', monospace">Nov 19</text>
 <text x="530" y="260" fill="#a3b0bf" font-size="11" >TypeScript</text>
 </g>
-<text x="928" y="288" fill="#7f91a3" font-size="10" text-anchor="end">Last contribution Dec 3</text>
+<text x="928" y="288" fill="#7f91a3" font-size="10" text-anchor="end">Last contribution Dec 4</text>
 </g>
 </svg>
